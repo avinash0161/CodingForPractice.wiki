@@ -32,9 +32,11 @@
   * To have less procedure call overhead, we can use insertion sort etc. when the size of array becomes less than a threshold.
 
 * **MergeSort **
-  * 
+  * Not in place. Requires array
+  * O(nLogn)
 
 ***
 
 # Questions:
-1. Counting the number of inversions
+**1. Counting the number of inversions in a list of numbers OR Find the number of intersections of line.**    
+Ans. Do mergeSort and during the process, record all instances where the numbers in the right array is smaller than the number in the left array.
