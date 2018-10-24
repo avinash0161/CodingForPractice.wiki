@@ -34,7 +34,7 @@
   * To have average case runtimes, we should choose better pivots. eg: median of 3,5 etc. OR random element as pivot.
   * To have less procedure call overhead, we can use insertion sort etc. when the size of array becomes less than a threshold.
 
-* **MergeSort **
+* **MergeSort**
    * Not in place. Requires array
    * O(nLogn)
    * Stable Sort
