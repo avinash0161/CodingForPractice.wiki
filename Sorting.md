@@ -32,8 +32,14 @@
   * To have less procedure call overhead, we can use insertion sort etc. when the size of array becomes less than a threshold.
 
 * **MergeSort **
-  * Not in place. Requires array
-  * O(nLogn)
+   * Not in place. Requires array
+   * O(nLogn)
+
+***
+
+### Best Case that can be achieved by Comparison based sorting
+
+* Any comparison based sorting method can be represented as a binary decision tree where each node is comparison between two indices. We go left if first index is lower than second and right otherwise. As for n elements, there can be n! permutations, one of which represents the actual sorted array, the number of leaves in this tree is n!. The depth of the tree is the minimum number of comparisons needed in worst case. The smallest depth of a tree with n! nodes is (log n!) which is theta(n log n). So, with comparison based sorting at least theta(n log n) comparisons must be made. Therefore, heapsort and mergesort are asymptotically optimal. However, it must be noted that these algorithms may make more comparisons than necessary.
 
 ***
 
