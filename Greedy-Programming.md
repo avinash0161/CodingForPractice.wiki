@@ -11,3 +11,7 @@
 
    * There are n tasks. Each has a start time and an end time. All tasks are to be scheduled. Find the smallest number of machines needed.
    * https://www.geeksforgeeks.org/minimum-number-platforms-required-railwaybus-station/
+
+4. **Huffman Encoding**
+   * You have to assign codes (prefix codes) to characters based on their frequency so that the overall cost of transmission is lowest.
+   * https://www.geeksforgeeks.org/huffman-coding-greedy-algo-3/
