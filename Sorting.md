@@ -43,6 +43,7 @@
    * O(nLogn)
    * A heap can be created from a random array in O(n) time
    * Not stable sort
+   * But note that if you just want first k elements, then that can be gotten in (k*Log n) time. In normal sorting case, it would take you n*Logn because you have to sort the full array. In Heapsort, you just heapify the array (O(n)) and then next biggest element can be output in Logn time. 
 
 ***
 
