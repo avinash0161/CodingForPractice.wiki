@@ -23,4 +23,4 @@ Flip the bits of number -> (Have number with all set bits) ^ number
 
 ***
 
-This isn't strictly related to bit-magic but there are questions like conversion of string to integer where you need to figure out if your next digit is going to cause an overflow. There use this answer on stackoverflow (https://stackoverflow.com/a/13661672/648290)
+This isn't strictly related to bit-magic but there are questions like conversion of string to integer where you need to figure out if your next digit is going to cause an overflow. There use this answer on stackoverflow (https://stackoverflow.com/a/13661672/648290). Pay special attention to the negative case. An implementation of this can be found at https://leetcode.com/problems/string-to-integer-atoi/
